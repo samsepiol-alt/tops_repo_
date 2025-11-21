@@ -1,1 +1,2 @@
-##funcion c function f_c2(){return 'c';}
+##funcion c function f_c(){return 'c';}
+
